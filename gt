@@ -1,0 +1,137 @@
+#include <stdio.h>
+// 0. importando bibliotecas
+int main(void) {
+
+    // 1. Declaracao de variaveis
+    double saldoInicial = 0;
+    double saldo = 0;
+
+    double despesa1 = 0;
+    double despesa2 = 0;
+    double despesa3 = 0;
+    double despesa4 = 0;
+    double despesa5 = 0;
+
+    double totalDespesas = 0;
+    double mediaDespesas = 0;
+    double porcentualGasto = 0;
+     
+    int quantidadesDespesas = 0;
+
+    // 2. Cabeçalho
+    printf("====================================\n"); 
+    printf("        SISTEMA FINANCEIRO 2\n");
+    printf("        CONTROLE DE DESPESAS\n");
+    printf("====================================\n");
+
+    // 3. Entrada do saldo inicial
+    printf("Informe o saldo inicial: R$ ");
+    scanf("%lf", &saldoInicial);
+
+    saldo = saldoInicial;
+
+    // 4. Primeira despesa
+    printf("\n=== DESPESA 1 ===\n");
+    printf("Informe o valor: R$ ");
+    scanf("%lf", &despesa1);
+
+    totalDespesas += despesa1;
+    saldo -= despesa1;
+    quantidadesDespesas++;
+
+    printf("Total gasto: R$ %.2f\n", totalDespesas);
+    printf("Saldo atual: R$ %.2f\n", saldo);
+
+    // 5. Segunda despesa
+    printf("\n=== DESPESA 2 ===\n");
+    printf("Informe o valor: R$ ");
+    scanf("%.2f", &despesa2);
+
+    totalDespesas += despesa2;
+    saldo -= despesa2;
+    quantidadesDespesas++;
+
+    printf("Total gasto: R$ %.2f\n", totalDespesas); 
+    printf("Saldo atual: R$ %.2f\n", saldo);
+
+    // 6. Terceira despesa
+    printf("\n=== DESPESA 3 ===\n");
+    printf("Informe o valor: R$ ");
+    scanf("%lf", &despesa3);
+
+    totalDespesas += despesa3;
+    saldo -= despesa3;
+    quantidadesDespesas++;
+
+    printf("Total gasto: R$ %.2f\n", totalDespesas); 
+    printf("Saldo atual: R$ %.2f\n", saldo);
+
+    // 7. Quarta despesa
+    printf("\n=== DESPESA 4 ===\n");
+    printf("Informe o valor: R$ ");
+    scanf("%lf", &despesa4);
+
+    totalDespesas += despesa4;
+    saldo -= despesa4;
+    quantidadesDespesas++;
+
+    printf("Total gasto: R$ %.2f\n", totalDespesas); 
+    printf("Saldo atual: R$ %.2f\n", saldo);
+
+    // 8. Quinta despesa
+    printf("\n=== DESPESA 5 ===\n");
+    printf("Informe o valor: R$ ");
+    scanf("%lf", &despesa5);
+
+    totalDespesas += despesa5;
+    saldo -= despesa5;
+    quantidadesDespesas++;
+
+    printf("Total gasto: R$ %.2f\n", totalDespesas); 
+    printf("Saldo atual: R$ %.2f\n", saldo);
+
+    // 9. Procesamento dos dados
+    mediaDespesas = totalDespesas / quantidadesDespesas;
+
+    percentualGasto = totalDespesas / saldoInicial * 100.0;
+
+    // 10. Relatorio final
+     printf("====================================\n"); 
+     printf("        RELATORIO FINANCEIRO 2\n");
+     printf("====================================\n");
+
+     printf("Saldo inicial: R$ %.2f\n", saldoInicial); 
+
+     printf("\n=== DESPESAS REGISTRADAS ===\n");
+
+     printf("Despesa 1: R$ %.2f\n", despesa5);
+     printf("Despesa 2: R$ %.2f\n", despesa5);
+     printf("Despesa 3: R$ %.2f\n", despesa5);
+     printf("Despesa 4: R$ %.2f\n", despesa5);
+     printf("Despesa 5: R$ %.2f\n", despesa5);
+
+     printf("\n=== RESUMO FINANCEIRO ===\n");
+
+     printf("Quantidade: %d\n", quantidadesDespesas);
+     printf("Total gasto: R$ %.2f\n", totalDespesas);
+     printf("Media das despesas: R$ %.2f\n", mediaDespesas);
+     printf("percentual gasto: %.2f%%\n", porcentualGasto);
+     printf("Saldo final: R$ %.2f\n", saldo);
+
+     printf("====================================\n"); 
+
+     return 0;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
